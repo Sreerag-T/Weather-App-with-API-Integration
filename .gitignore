@@ -1,0 +1,20 @@
+# Node modules (only if you used npm/tailwind build)
+node_modules/
+
+# Environment variables (if API key stored here)
+.env
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Build / cache (if any tools used)
+dist/
+build/
+.cache/
