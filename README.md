@@ -17,4 +17,4 @@ A weather forecast app using JavaScript and Tailwind CSS.
 ## Author
 Sreerag T
 
-Github : 
+Github : https://github.com/Sreerag-T/Weather-App-with-API-Integration
