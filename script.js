@@ -16,7 +16,7 @@ searchBtn.addEventListener("click", () => {
 });
 
 locationBtn.addEventListener("click", getLocationWeather);
-toggleBtn.addEventListener("click", toggleTemp);
+toggleBtn.addEventListener("click", toggleTemp)
 
 // FETCH WEATHER
 async function getWeather(city) {
