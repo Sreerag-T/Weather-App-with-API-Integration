@@ -35,7 +35,7 @@ async function getWeather(city) {
     getForecast(city);
 
   } catch (err) {
-    showError(err.message);
+    showError(err.message)
   }
 }
 
