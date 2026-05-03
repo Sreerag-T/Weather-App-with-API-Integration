@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  transition: background 0.5s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Weather Card */
+#weatherCard {
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.8);
+}
+
+/* Hover */
+button:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+/* Forecast Cards */
+#forecast div {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Popup */
+#popup {
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+body.sunny {
+  background: linear-gradient(to right, #56ccf2, #2f80ed);
+}
+
+body.rainy {
+  background: linear-gradient(to right, #373b44, #4286f4);
+}
+
+body.cloudy {
+  background: linear-gradient(to right, #bdc3c7, #2c3e50);
+}
+
+body.night {
+  background: linear-gradient(to right, #141e30, #243b55);
+}
+
+#weatherCard {
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.6);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
