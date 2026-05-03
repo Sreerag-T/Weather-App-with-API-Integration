@@ -1,4 +1,4 @@
-const apiKey = "55701e575582480cadb152627260305";
+const apiKey = "api";
 
 let isCelsius = true;
 let currentTemp = 0;
