@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gradient-to-r from-blue-200 to-blue-400 min-h-screen">
+
+  <!-- MAIN CONTAINER -->
+  <div class="max-w-4xl mx-auto text-center p-4">
+
+    <!-- TITLE -->
+    <h1 class="text-4xl font-bold mt-6 text-gray-800">
+      🌤 Weather App
+    </h1>
+
+    <!-- SEARCH -->
+    <div class="mt-6 flex flex-col md:flex-row gap-3 justify-center">
+      
+      <input id="cityInput" type="text"
+        placeholder="Enter city..."
+        class="p-3 rounded-lg border w-full md:w-64 focus:outline-none focus:ring-2 focus:ring-blue-400">
+
+      <button id="searchBtn"
+        class="bg-blue-500 hover:bg-blue-600 text-white px-5 py-2 rounded-lg shadow">
+        Search
+      </button>
+
+      <button id="locationBtn"
+        class="bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-lg shadow">
+        📍 Current
+      </button>
+
+    </div>
+
+    <!-- DROPDOWN -->
+    <select id="recentCities"
+      class="mt-4 p-2 border rounded-lg hidden mx-auto block shadow">
+    </select>
+
+    <!-- ERROR -->
+    <p id="error" class="text-red-600 mt-3 font-medium"></p>
+
+    <!-- LOADER -->
+    <div id="loader" class="hidden mt-4">
+      <div class="animate-spin rounded-full h-10 w-10 border-b-2 border-blue-600 mx-auto"></div>
+    </div>
+
+    <!-- WEATHER CARD -->
+    <div id="weatherCard"
+      class="mt-6 p-6 rounded-2xl shadow-lg bg-white/70 backdrop-blur-md w-full md:w-96 mx-auto hidden">
+    </div>
+
+    <!-- TOGGLE -->
+    <button id="toggleTemp"
+      class="mt-4 bg-gray-800 hover:bg-black text-white px-4 py-2 rounded-lg shadow">
+      Switch °C / °F
+    </button>
+
+    <!-- FORECAST -->
+    <div id="forecast"
+      class="grid grid-cols-2 md:grid-cols-5 gap-4 mt-8"></div>
+
+    <!-- POPUP -->
+    <div id="popup"
+      class="fixed top-5 right-5 bg-red-500 text-white px-4 py-2 rounded-lg shadow hidden">
+    </div>
+
+    <!-- FOOTER -->
+    <p class="mt-10 text-sm text-gray-700">
+      Built with ❤️ using JavaScript & WeatherAPI
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
