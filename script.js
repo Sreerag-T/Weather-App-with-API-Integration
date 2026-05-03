@@ -1,7 +1,7 @@
 const apiKey = "55701e575582480cadb152627260305";
 
 let isCelsius = true;
-let currentTemp = 0;
+// let currentTemp = 0;
 
 // ELEMENTS
 const searchBtn = document.getElementById("searchBtn");
@@ -35,7 +35,7 @@ async function getWeather(city) {
     getForecast(city);
 
   } catch (err) {
-    showError(err.message)
+    showError(err.message);
   }
 }
 
